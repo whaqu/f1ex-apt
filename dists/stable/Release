@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 05:37:33 +0000
+Label: F1ex
+Origin: F1ex
+Suite: stable
+MD5Sum:
+ f3d497e84d4f98b04306210a287173c8              132 Release
+ 6c76afb3c0c87df24fe6924330ebb410             3437 main/binary-amd64/Packages
+ 35d7fcab2c42e46273d878ed38c228b4             1626 main/binary-amd64/Packages.gz
+SHA1:
+ ee5ef2b8e303a84178e13691a4ebc1f20de63c87              132 Release
+ 2e086d14ddc8cda925e0ce151aaa18a8eab280f9             3437 main/binary-amd64/Packages
+ 403ad39ec81139a92d6e492f6d0bc8331abf605f             1626 main/binary-amd64/Packages.gz
+SHA256:
+ 4e9b700642d72632121ade8e58115609312bada7a06922bcb10460e703a6776a              132 Release
+ 78894fbc1e0cb74f84b65a3d818f0afda3a27713d68c8cbb6982206082aad36e             3437 main/binary-amd64/Packages
+ f1ddde1e54ba524d5b8bec23c9a171039979a40a49f41372bc0b07eb4bdf860d             1626 main/binary-amd64/Packages.gz
+SHA512:
+ 3e26b477e7a17ff174c3d993d65998d4f796d33691d8369e28ebc77dccc7ebfd8dceec3e6ba857ef4ff827974e50b0b651818c475aeb225517d1601cd35d65af              132 Release
+ 25c6a6aab1caa7aa13bf6229214d7242656bd9c584ffc4b2e6f4cc68ab27bc3b4f2b0d3e1a1d21c30ec0d606dd192601d2bfbbc78a1b9fd7d76b5bf1e90c75e5             3437 main/binary-amd64/Packages
+ 1339d2d0d4df74fb197374f9df6c7ebc952b4375fa11a3aed00e8f453c2372dc161b1728386c6f52189befac5917ce80ab14cd3a47b7105669103dcb1f0fc517             1626 main/binary-amd64/Packages.gz
