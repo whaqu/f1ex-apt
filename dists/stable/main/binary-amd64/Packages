@@ -1,21 +1,5 @@
 Package: f1ex-archive
 Architecture: all
-Version: 0.4~dev1+25
-Priority: optional
-Section: admin
-Maintainer: F1ex OS <noreply@f1ex.invalid>
-Filename: pool/main/f1ex-archive_0.4~dev1+25_all.deb
-Size: 1312
-MD5sum: 2fe426ffd5d488ce0401158fdb12b438
-SHA1: a3f2b426bee8d3f662a591a2f0a2bc9e4a303e93
-SHA256: 81e6e23723009c9b4db01151f6b2350c9fc296bbf8b31a2801c641935c8818a7
-SHA512: d4472533a4de4a16be64a751fd9c5f119b5c85de5585113acb1477c0f90f9c46a55c4ffd687638ff958b5afa07cd20e4c9b08051e825d11e2c4b33e2412e8a21
-Description: F1ex OS update repository
- Adds the F1ex OS APT repository so f1ex-* packages update through the
- normal Update Manager / apt upgrade.
-
-Package: f1ex-archive
-Architecture: all
 Version: 0.4~dev1+26
 Priority: optional
 Section: admin
@@ -46,24 +30,21 @@ Description: F1ex OS update repository
  Adds the F1ex OS APT repository so f1ex-* packages update through the
  normal Update Manager / apt upgrade.
 
-Package: f1ex-desktop
+Package: f1ex-archive
 Architecture: all
-Version: 0.4~dev1+25
+Version: 0.4~dev1+28
 Priority: optional
-Section: metapackages
+Section: admin
 Maintainer: F1ex OS <noreply@f1ex.invalid>
-Depends: gamemode, flatpak, f1ex-theme, f1ex-archive
-Recommends: gamescope, mangohud, systemd-zram-generator
-Conflicts: f1ex-portable
-Filename: pool/main/f1ex-desktop_0.4~dev1+25_all.deb
-Size: 1132
-MD5sum: 5c2418a4c1e5bef4d51737b5993e4d57
-SHA1: 92f449d459a422cd09d7b7ff9fb9c3b704c4dbd9
-SHA256: 49c1b369e9555a3bd33520104932a8f10443bad745deb474db8eeef16c108878
-SHA512: fee1eee83a7fa8ee0d19d999bdefaa0dff4f592f07688fc4486bfb6078b41792fe9c671b239b40021b125949c18b143b244068dde6307841e6e657a2f71eb402
-Description: F1ex OS desktop edition base
- Metapackage for the F1ex OS installer edition (ROG Xbox Ally X).
- Pulls in the gaming basics and loads the NTSYNC kernel module at boot.
+Filename: pool/main/f1ex-archive_0.4~dev1+28_all.deb
+Size: 1312
+MD5sum: 27f214106a24b0efe1e943bba08e251d
+SHA1: cc392c9668b2fd6c949622e5fcd1f10f34d9d51c
+SHA256: 44fbfaedad89d462a27e6c68a2535d5c83c1a4750a8f71a2886c5a134d49c7ea
+SHA512: 373f6e01be58b5250673ef323c518dba0a3688599ab97e50ea4f0f14764659a37db3a8706485cf054b0f6ec47cdd4bd7b28f364854fc4e1d74c7f7c1347cc486
+Description: F1ex OS update repository
+ Adds the F1ex OS APT repository so f1ex-* packages update through the
+ normal Update Manager / apt upgrade.
 
 Package: f1ex-desktop
 Architecture: all
@@ -103,24 +84,24 @@ Description: F1ex OS desktop edition base
  Metapackage for the F1ex OS installer edition (ROG Xbox Ally X).
  Pulls in the gaming basics and loads the NTSYNC kernel module at boot.
 
-Package: f1ex-portable
+Package: f1ex-desktop
 Architecture: all
-Version: 0.4~dev1+25
+Version: 0.4~dev1+28
 Priority: optional
 Section: metapackages
 Maintainer: F1ex OS <noreply@f1ex.invalid>
 Depends: gamemode, flatpak, f1ex-theme, f1ex-archive
-Recommends: mangohud, systemd-zram-generator
-Conflicts: f1ex-desktop
-Filename: pool/main/f1ex-portable_0.4~dev1+25_all.deb
+Recommends: gamescope, mangohud, systemd-zram-generator
+Conflicts: f1ex-portable
+Filename: pool/main/f1ex-desktop_0.4~dev1+28_all.deb
 Size: 1140
-MD5sum: 7ef119ce02395922280d669b2ad13d79
-SHA1: 83164e621c1bc543c34252a4c84b441af632144d
-SHA256: cd429f17048d8dd0059c0ea6cf479259f199dc16c7fa7347ce2dcc3a84738153
-SHA512: 0801eaa38708895ef09754842cf7a4989e54dde91ed85d9dd4cece1261df1054e4314061ae4a5e61d6a2c5fd8eddfe504f45f7cc97ce9ccd79d35da9cbc51cc2
-Description: F1ex OS portable edition base
- Metapackage for the F1ex OS portable live USB edition (any x86-64 PC).
- Pulls in light gaming basics and loads the NTSYNC kernel module at boot.
+MD5sum: c66cf8603a9ebb33337f2f60fbb621a2
+SHA1: 9f95280827203c728c737d77f357ee2c0a0bae99
+SHA256: f110a2917dc9dbbcaec83601ac055070ee428eb77de8ef8399a02e80a537df21
+SHA512: 1fd9f9f007244e33893d2c731e08e250d5c077d49e76e59aeccdb84236979a70c2225c12fd661d296addb3b1954a484559d2dfb67f59e8923cc7afcf4435d6c9
+Description: F1ex OS desktop edition base
+ Metapackage for the F1ex OS installer edition (ROG Xbox Ally X).
+ Pulls in the gaming basics and loads the NTSYNC kernel module at boot.
 
 Package: f1ex-portable
 Architecture: all
@@ -160,24 +141,24 @@ Description: F1ex OS portable edition base
  Metapackage for the F1ex OS portable live USB edition (any x86-64 PC).
  Pulls in light gaming basics and loads the NTSYNC kernel module at boot.
 
-Package: f1ex-theme
+Package: f1ex-portable
 Architecture: all
-Version: 0.4~dev1+25
+Version: 0.4~dev1+28
 Priority: optional
-Section: x11
+Section: metapackages
 Maintainer: F1ex OS <noreply@f1ex.invalid>
-Depends: rofi, dconf-cli, plymouth, fcitx5, fcitx5-hangul, im-config, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-xlib, python3-evdev
-Recommends: gir1.2-wnck-3.0, fonts-inter, fonts-noto-cjk, gnome-screenshot | xfce4-screenshooter, mint-themes, mint-y-icons, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5
-Filename: pool/main/f1ex-theme_0.4~dev1+25_all.deb
-Size: 4305680
-MD5sum: 0a43e1222f5bdbf5ea64ace309c3c008
-SHA1: cb821ddd7aabe0aad87c551372104e2b7ad2ec14
-SHA256: 29358403c841be8cf4a96a6484ebca7f1bebce5b571de43066691a2b958e8e32
-SHA512: bd470553bf9a3f829ba7faa3e6c584869fcb7c40ef0fe351db88639ec1b595a5e80c7b65005be7dd67e41868eb83ec860a1452bb14344e8b82e47b79e51c2a00
-Description: F1ex OS look: monochrome theme, dock, search menu and branding
- Black and white theme defaults, F1ex logo icons, boot splash, login screen,
- wallpaper, a floating top bar with quick settings, a rounded bottom dock (Plank), a search-only launcher (rofi)
- and Korean input (fcitx5-hangul) enabled by default.
+Depends: gamemode, flatpak, f1ex-theme, f1ex-archive
+Recommends: mangohud, systemd-zram-generator
+Conflicts: f1ex-desktop
+Filename: pool/main/f1ex-portable_0.4~dev1+28_all.deb
+Size: 1144
+MD5sum: 65b3be1938f509110c606e7b2dbed35b
+SHA1: f338f811d12b0e19e9b1867710531f37de8db777
+SHA256: ac65ef7b7d61469a4adb42941fc21380fc88123203244579b29357784a1c2563
+SHA512: 2e2998df5ad4f99ac2e386835aefc3de141f8e9d823929273e8c9555241ae2f44a4560c4c869984d1a836da04c600ac121139dcd4a559be0b78f39d40f4a43ae
+Description: F1ex OS portable edition base
+ Metapackage for the F1ex OS portable live USB edition (any x86-64 PC).
+ Pulls in light gaming basics and loads the NTSYNC kernel module at boot.
 
 Package: f1ex-theme
 Architecture: all
@@ -212,6 +193,25 @@ MD5sum: a2f98658a1b8479852f218e2ded885aa
 SHA1: 6d578453bae5134ca82809ebbc2dd912b7e158f7
 SHA256: 02dcf402f1bfdc457e72011688bca88b7c9851fd920c2882808ca27198c4e623
 SHA512: 2f083972a2aa29b39217eadb45c830915ea686fbeb3cdf3348e00dfc2ee728982162e60ddab761cd14ecb5b05e45c77600065ce3147e5c8bbbd1cded1a647264
+Description: F1ex OS look: monochrome theme, dock, search menu and branding
+ Black and white theme defaults, F1ex logo icons, boot splash, login screen,
+ wallpaper, a floating top bar with quick settings, a rounded bottom dock (Plank), a search-only launcher (rofi)
+ and Korean input (fcitx5-hangul) enabled by default.
+
+Package: f1ex-theme
+Architecture: all
+Version: 0.4~dev2+28
+Priority: optional
+Section: x11
+Maintainer: F1ex OS <noreply@f1ex.invalid>
+Depends: rofi, dconf-cli, plymouth, fcitx5, fcitx5-hangul, im-config, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-xlib, python3-evdev
+Recommends: miniupnpc, gir1.2-wnck-3.0, fonts-inter, fonts-noto-cjk, gnome-screenshot | xfce4-screenshooter, mint-themes, mint-y-icons, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5
+Filename: pool/main/f1ex-theme_0.4~dev2+28_all.deb
+Size: 4327556
+MD5sum: 4126e2d18c0e50c0d403e71d1d5eb6d6
+SHA1: 5bea8a49a4ee31b415bfd3969935f03c8d4c6c8e
+SHA256: 5b1495bc90953fb715e62cd1f55b59dfecb20dac14b2917f1f25797db91277c1
+SHA512: 6dbadab04e9918b20ade8c717061a53d186f1e398004ff2bc0559f111380dc61c7e6e73c0fb5d3a531b2b8f5c08055b7d6337727299ad061276adc92d59c60a3
 Description: F1ex OS look: monochrome theme, dock, search menu and branding
  Black and white theme defaults, F1ex logo icons, boot splash, login screen,
  wallpaper, a floating top bar with quick settings, a rounded bottom dock (Plank), a search-only launcher (rofi)
