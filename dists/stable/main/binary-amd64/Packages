@@ -1,21 +1,5 @@
 Package: f1ex-archive
 Architecture: all
-Version: 0.4~dev1+38
-Priority: optional
-Section: admin
-Maintainer: F1ex OS <noreply@f1ex.invalid>
-Filename: pool/main/f1ex-archive_0.4~dev1+38_all.deb
-Size: 1548
-MD5sum: 06bef64cf9f358a19778e9d1b567daed
-SHA1: 7f824380d5d1f9a55c93840dadbb1a369465287e
-SHA256: fd778ea7a6fba2157c3001220a25df8e3ab5193455127b3b15f61b07519d4ed9
-SHA512: 44db0241fa29a4f98727775ea603b50187a3dd69b3168009951ab7e5204b945d44547e5c7ae13a1e686a4114a40b2b2f9750d19f18b6ca06840262e8d71ec6e1
-Description: F1ex OS update repository
- Adds the F1ex OS APT repository so f1ex-* packages update through the
- normal Update Manager / apt upgrade.
-
-Package: f1ex-archive
-Architecture: all
 Version: 0.4~dev1+39
 Priority: optional
 Section: admin
@@ -46,24 +30,21 @@ Description: F1ex OS update repository
  Adds the F1ex OS APT repository so f1ex-* packages update through the
  normal Update Manager / apt upgrade.
 
-Package: f1ex-desktop
+Package: f1ex-archive
 Architecture: all
-Version: 0.4~dev1+38
+Version: 0.4~dev1+41
 Priority: optional
-Section: metapackages
+Section: admin
 Maintainer: F1ex OS <noreply@f1ex.invalid>
-Depends: gamemode, flatpak, f1ex-theme, f1ex-archive
-Recommends: gamescope, mangohud, systemd-zram-generator
-Conflicts: f1ex-portable
-Filename: pool/main/f1ex-desktop_0.4~dev1+38_all.deb
-Size: 1136
-MD5sum: 6560d72abfade48079cbd0499f771f5e
-SHA1: 38c4bd339b0e4a56b82d02b36f80de07272e0ea3
-SHA256: 367f0c424014f8765c3f9a8e39a8ab2c6af6081f4f3d3fbe13fc43da835cb66f
-SHA512: 935e2478ca01b7d30ce83eaf24b1f8d0f4951e38c7047a29ce3a3aedda119b972c9cfd767b528d99d4655c89c0b402817207011a16df79d2b9bbdfe1cc1b7fbb
-Description: F1ex OS desktop edition base
- Metapackage for the F1ex OS installer edition (ROG Xbox Ally X).
- Pulls in the gaming basics and loads the NTSYNC kernel module at boot.
+Filename: pool/main/f1ex-archive_0.4~dev1+41_all.deb
+Size: 1552
+MD5sum: 3a54d36541e28082c62f0ae421fa55d8
+SHA1: b0b996cd268bb6422b1d6a408d7e608310e8fb04
+SHA256: 064c0c650b16d3eea99ddebb8ed72aa3ca08139c8f1c002054af7c7d2c65df57
+SHA512: 0fa7639486e5a1a0262c51834afee64684d807d9a3fd8257eac62067c4a68009924b4c1e3cc318d4e7b2cd9f674c83211f3b58804c3fb1de5e44053dfc9f0f7e
+Description: F1ex OS update repository
+ Adds the F1ex OS APT repository so f1ex-* packages update through the
+ normal Update Manager / apt upgrade.
 
 Package: f1ex-desktop
 Architecture: all
@@ -103,24 +84,24 @@ Description: F1ex OS desktop edition base
  Metapackage for the F1ex OS installer edition (ROG Xbox Ally X).
  Pulls in the gaming basics and loads the NTSYNC kernel module at boot.
 
-Package: f1ex-portable
+Package: f1ex-desktop
 Architecture: all
-Version: 0.4~dev1+38
+Version: 0.4~dev1+41
 Priority: optional
 Section: metapackages
 Maintainer: F1ex OS <noreply@f1ex.invalid>
 Depends: gamemode, flatpak, f1ex-theme, f1ex-archive
-Recommends: mangohud, systemd-zram-generator
-Conflicts: f1ex-desktop
-Filename: pool/main/f1ex-portable_0.4~dev1+38_all.deb
-Size: 1144
-MD5sum: d40877e7f93d1091984bc5221ef5b2fc
-SHA1: 8d8f983bb26e7837a67cd3f97f95f1e721434633
-SHA256: 781669e6090dbe9ad34d1aa7efa02f0e6f80e7993d9a9b5145a7d9c95a7250a6
-SHA512: 578e80f5aabf771841208ea72db8efb6f62f9f66e9e64126b9927cabed7964892ce79fe62d3cb634c851ed0cb8870505260046dcef58ea28f23fa01d26f82a49
-Description: F1ex OS portable edition base
- Metapackage for the F1ex OS portable live USB edition (any x86-64 PC).
- Pulls in light gaming basics and loads the NTSYNC kernel module at boot.
+Recommends: gamescope, mangohud, systemd-zram-generator
+Conflicts: f1ex-portable
+Filename: pool/main/f1ex-desktop_0.4~dev1+41_all.deb
+Size: 1132
+MD5sum: be30d477cd0f7b6e2ff9d26258c90a6d
+SHA1: ee432a4e2eeb3d7a8b2ccf5d9c2432ef74713280
+SHA256: d9546f6fb2a8364c200c1cb4004ad4845c2a2cd0d4632df1c9e3fc0b5e78295c
+SHA512: 456e8e48fe22034405fbe6e121542d2009b1b68a6e335712230cde881193e1a182eff925365fe9bd8a197a41a4b46af7cbaacea052ede757be1d7e0a55b364ac
+Description: F1ex OS desktop edition base
+ Metapackage for the F1ex OS installer edition (ROG Xbox Ally X).
+ Pulls in the gaming basics and loads the NTSYNC kernel module at boot.
 
 Package: f1ex-portable
 Architecture: all
@@ -160,30 +141,24 @@ Description: F1ex OS portable edition base
  Metapackage for the F1ex OS portable live USB edition (any x86-64 PC).
  Pulls in light gaming basics and loads the NTSYNC kernel module at boot.
 
-Package: f1ex-remote
+Package: f1ex-portable
 Architecture: all
-Version: 0.6~dev4+38
+Version: 0.4~dev1+41
 Priority: optional
-Section: net
+Section: metapackages
 Maintainer: F1ex OS <noreply@f1ex.invalid>
-Depends: f1ex-theme (>= 0.4~dev6), python3, x11vnc, openssl, sudo, adduser
-Recommends: lego, miniupnpc, acl
-Filename: pool/main/f1ex-remote_0.6~dev4+38_all.deb
-Size: 212956
-MD5sum: 6f00c787cee614fa8b836cbe6bcb1720
-SHA1: 8086187172a7d29eb414b6a8bf3569fb241013c4
-SHA256: 1e12498ac0e0af871bcf303610ef67bfcef349750ef9491ba971411ad91ff1b7
-SHA512: fc7fba8d6587aeba560dd494250e2c4067197626f4423d50b0e3940206289077dd31a59f739167f77b3dce6fdcc653254068a0880768eefd79a880ec27b691b0
-Description: F1ex OS remote access for the Linux computer (server) device
- Web dashboard for every server setting (server apps, power limit, fans, port
- forwarding, domain, widgets) and the Linux desktop, from another device's browser
- over HTTPS. Also a personal NAS-style cloud: upload/download, folders, share
- links, trash and storage overview. Browsers can be remembered (cookie).
- Claude connector (MCP over HTTPS with OAuth, off by default): Claude can use the
- dashboard tools with per-connection permissions and confirmation for risky actions.
- Password login with lockout, home network only by default, optional internet access
- through the router (UPnP) and a Let's Encrypt certificate via DuckDNS.
- Installed only when the device type is "Linux computer" (F1ex device setup).
+Depends: gamemode, flatpak, f1ex-theme, f1ex-archive
+Recommends: mangohud, systemd-zram-generator
+Conflicts: f1ex-desktop
+Filename: pool/main/f1ex-portable_0.4~dev1+41_all.deb
+Size: 1140
+MD5sum: 0adaf0881e509e5902f34f8bd362dd38
+SHA1: 0b70af8f0b4550aa5d677350f552b226fbf52c3e
+SHA256: 5dfba05b29e825f4942a04abe1d006db673db8238e50aa828dbdc4cd09d924c1
+SHA512: 55efba4e2b51a8a4b65c81df8ed3c8e0723cd72c2881988ca1ab4bfdc77b9e95dfaed8212d3eca4fed55b173281a8b46475efc70c4034d163489f64157173416
+Description: F1ex OS portable edition base
+ Metapackage for the F1ex OS portable live USB edition (any x86-64 PC).
+ Pulls in light gaming basics and loads the NTSYNC kernel module at boot.
 
 Package: f1ex-remote
 Architecture: all
@@ -235,24 +210,32 @@ Description: F1ex OS remote access for the Linux computer (server) device
  through the router (UPnP) and a Let's Encrypt certificate via DuckDNS.
  Installed only when the device type is "Linux computer" (F1ex device setup).
 
-Package: f1ex-theme
+Package: f1ex-remote
 Architecture: all
-Version: 0.4~dev7+38
+Version: 0.6~dev7+41
 Priority: optional
-Section: x11
+Section: net
 Maintainer: F1ex OS <noreply@f1ex.invalid>
-Depends: rofi, dconf-cli, plymouth, fcitx5, fcitx5-hangul, im-config, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-xlib, python3-evdev
-Recommends: miniupnpc, gir1.2-wnck-3.0, fonts-inter, fonts-noto-cjk, gnome-screenshot | xfce4-screenshooter, mint-themes, mint-y-icons, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5
-Filename: pool/main/f1ex-theme_0.4~dev7+38_all.deb
-Size: 4359104
-MD5sum: 258e68106c7c260b0cf4dcaad6636b62
-SHA1: 2e6cdc315a82c09fc7259067d749359f2f86e633
-SHA256: c9a1e0d56dd8ecfeb63be438b5214036a5170fee70ced5a69c1169c1377757e5
-SHA512: b97de00dcf6c4133b57a11afbba3a6566bfb56def2ae94b07f3e40e1b9684b316da07f92234d5cb3f2f64d46cc71cbe05857dcea702a748e802757dc39434a1a
-Description: F1ex OS look: monochrome theme, dock, search menu and branding
- Black and white theme defaults, F1ex logo icons, boot splash, login screen,
- wallpaper, a floating top bar with quick settings, a rounded bottom dock (Plank), a search-only launcher (rofi)
- and Korean input (fcitx5-hangul) enabled by default.
+Depends: f1ex-theme (>= 0.4~dev9), python3, x11vnc, openssl, sudo, adduser
+Recommends: lego, miniupnpc, acl
+Filename: pool/main/f1ex-remote_0.6~dev7+41_all.deb
+Size: 222832
+MD5sum: b258b13abf0d8ce4eb297afb9ebcb1bd
+SHA1: b98712d43ec9b016ff6e71986c54d04505b11ff1
+SHA256: 61e2d38275d24163a93b26977eaa24c34f93fee6f0c263d1d5dcaeefb62f2d16
+SHA512: f835a2cdfe11f922ae38d7ffd1520ac2dbd6be65afa3619e5786efb0ae3a0dbf9341d99210557bf439c51b65e57ac3907bd164beb4f2b1e3763529e9e3d324cf
+Description: F1ex OS remote access for the Linux computer (server) device
+ Web dashboard for every server setting (server apps, power limit, fans, port
+ forwarding, domain, widgets) and the Linux desktop, from another device's browser
+ over HTTPS. Also a personal NAS-style cloud: upload/download, folders, share
+ links, trash and storage overview. Browsers can be remembered (cookie).
+ One-click updates from the web: check, package list with versions, install with
+ progress and log (keeps going while the web restarts), and repair hints on failure.
+ Claude connector (MCP over HTTPS with OAuth, off by default): Claude can use the
+ dashboard tools with per-connection permissions and confirmation for risky actions.
+ Password login with lockout, home network only by default, optional internet access
+ through the router (UPnP) and a Let's Encrypt certificate via DuckDNS.
+ Installed only when the device type is "Linux computer" (F1ex device setup).
 
 Package: f1ex-theme
 Architecture: all
@@ -287,6 +270,25 @@ MD5sum: 5aa64d612ab03eb92e3767afdd984211
 SHA1: 891635336e3d1c2a09493312ec4c3c21df580026
 SHA256: cbebdbea2422fc500d3c4ab084b584a35cfadc2ac3bd6251b2c90f745293d8d1
 SHA512: 5f2bc9ea5de32ecef9f8e59daa5c1ab9a9b93f5805e3bb8da9989ff58cf4c66ccf87bb4783d74a37f24e31497f01db8cde9dd221c1326f61f2612c2b4dec4e2c
+Description: F1ex OS look: monochrome theme, dock, search menu and branding
+ Black and white theme defaults, F1ex logo icons, boot splash, login screen,
+ wallpaper, a floating top bar with quick settings, a rounded bottom dock (Plank), a search-only launcher (rofi)
+ and Korean input (fcitx5-hangul) enabled by default.
+
+Package: f1ex-theme
+Architecture: all
+Version: 0.4~dev9+41
+Priority: optional
+Section: x11
+Maintainer: F1ex OS <noreply@f1ex.invalid>
+Depends: rofi, dconf-cli, plymouth, fcitx5, fcitx5-hangul, im-config, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-xlib, python3-evdev
+Recommends: miniupnpc, gir1.2-wnck-3.0, fonts-inter, fonts-noto-cjk, gnome-screenshot | xfce4-screenshooter, mint-themes, mint-y-icons, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5
+Filename: pool/main/f1ex-theme_0.4~dev9+41_all.deb
+Size: 4359756
+MD5sum: 9fd816a74bf851bebebe15bf72b4bb0e
+SHA1: 873de9f2be6ce2e5e2a8162ef9fb11769407cc56
+SHA256: 1608d4daaba1b95c039c5da293d30e8db297128a159d5e23b3c5cba189da1b07
+SHA512: 3063b848438f060040de0818e7e9e44e38892313b07dd9fb61021550d78d2167704b1b714294224c2775648c92fe8f1151da3c4dbd1f9c25ccdff4890fe8e6c0
 Description: F1ex OS look: monochrome theme, dock, search menu and branding
  Black and white theme defaults, F1ex logo icons, boot splash, login screen,
  wallpaper, a floating top bar with quick settings, a rounded bottom dock (Plank), a search-only launcher (rofi)
